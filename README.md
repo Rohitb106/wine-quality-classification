@@ -1,88 +1,35 @@
-🍷 Wine Quality Classification
-📌 Overview
+Wine Quality Classification
+Overview
 
-This project predicts wine quality using machine learning classification models.
-The dataset contains physicochemical properties of red and white wines, and the goal is to classify wine quality levels.
+Predicting wine quality (0–10) using chemical properties like acidity, alcohol, and density.
 
-📂 Dataset
+Methods
 
-Source: Wine Quality Dataset on Kaggle
+Models: Random Forest, SGD, SVC
 
-Features: acidity, density, alcohol, pH, sulphates, etc.
+Libraries: Pandas, NumPy, Scikit-learn, Seaborn, Matplotlib
 
-Target: Wine Quality (score 0–10)
+Evaluation: Accuracy, F1-score, Confusion Matrix
 
-⚙️ Methods
+Results
 
-Data Preprocessing
+Random Forest gave the best performance
 
-Handling missing values
+Alcohol, sulphates, and acidity were top predictors
 
-Normalization of features
+How to Run
 
-Train-test split
-
-Feature Analysis
-
-Correlation heatmap
-
-Distribution plots
-
-Models Used
-
-Random Forest Classifier
-
-Stochastic Gradient Descent (SGD) Classifier
-
-Support Vector Classifier (SVC)
-
-Evaluation Metrics
-
-Accuracy
-
-Precision, Recall, F1-score
-
-Confusion Matrix
-
-📊 Visualizations
-
-Correlation heatmap of chemical features
-
-Distribution of wine quality scores
-
-Model performance comparison
-
-🚀 Results
-
-Random Forest performed best with highest accuracy.
-
-Features like alcohol, sulphates, and acidity were key predictors of wine quality.
-
-💡 Insights
-
-Higher alcohol content is positively correlated with better wine quality.
-
-Balanced acidity and sulphates improve classification accuracy.
-
-Non-linear models like Random Forest capture complex feature interactions effectively.
-
-🛠️ Tech Stack
-
-Python
-
-Pandas, NumPy
-
-Matplotlib, Seaborn
-
-Scikit-learn
-
-📎 How to Run
-
-Clone the repository
+Clone repo
 
 git clone https://github.com/your-username/wine-quality-classification.git
-cd wine-quality-classification
 
 
-Open and run the Colab notebook:
-Wine_Quality_Classification.ipynb
+Run the Colab notebook: Wine_Quality_Classification.ipynb
+
+Insights
+
+Higher alcohol generally leads to better wine quality.
+
+Volatile acidity negatively impacts wine rating.
+
+Random Forest balances accuracy and interpretability best.
