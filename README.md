@@ -1,35 +1,35 @@
-Wine Quality Classification
-Overview
+## Wine Quality Classification
+## Overview
 
 Predicting wine quality (0–10) using chemical properties like acidity, alcohol, and density.
 
-Methods
+## Methods:
 
-Models: Random Forest, SGD, SVC
+-Models: Random Forest, SGD, SVC
 
-Libraries: Pandas, NumPy, Scikit-learn, Seaborn, Matplotlib
+-Libraries: Pandas, NumPy, Scikit-learn, Seaborn, Matplotlib
 
-Evaluation: Accuracy, F1-score, Confusion Matrix
+-Evaluation: Accuracy, F1-score, Confusion Matrix
 
-Results
+## Results:
 
-Random Forest gave the best performance
+-Random Forest gave the best performance
 
-Alcohol, sulphates, and acidity were top predictors
+-Alcohol, sulphates, and acidity were top predictors
 
-How to Run
+## How to Run:
 
-Clone repo
+-Clone repo
 
 git clone https://github.com/your-username/wine-quality-classification.git
 
 
 Run the Colab notebook: Wine_Quality_Classification.ipynb
 
-Insights
+## Insights:
 
-Higher alcohol generally leads to better wine quality.
+-Higher alcohol generally leads to better wine quality.
 
-Volatile acidity negatively impacts wine rating.
+-Volatile acidity negatively impacts wine rating.
 
-Random Forest balances accuracy and interpretability best.
+-Random Forest balances accuracy and interpretability best.
